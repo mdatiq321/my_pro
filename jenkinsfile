@@ -2,11 +2,10 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME = "mdatiq321/rct_pro:latest"
+        IMAGE_NAME = "ateeq10/rct_pro:latest"
     }
 
     stages {
-        
 
         stage('Build Docker Image') {
             steps {
