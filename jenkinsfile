@@ -6,11 +6,7 @@ pipeline {
     }
 
     stages {
-        stage('Clone GitHub Repo') {
-            steps {
-                git 'https://github.com/mdatiq321/my_pro.git'
-            }
-        }
+        
 
         stage('Build Docker Image') {
             steps {
